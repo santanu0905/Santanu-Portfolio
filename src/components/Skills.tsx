@@ -3,16 +3,32 @@ import { Card } from '@/components/ui/card';
 const Skills = () => {
   const skillCategories = [
     {
-      title: "Frontend",
+      title: "Languages",
       skills: [
         { name: "JavaScript", icon: "🟨" },
-        { name: "React", icon: "⚛️" },
-        { name: "Tailwind CSS", icon: "💨" },
+        { name: "Python", icon: "🐍" },
         { name: "HTML", icon: "📄" },
-        { name: "CSS", icon: "🎨" },
-        { name: "Framer Motion", icon: "🎭" },
+        { name: "CSS", icon: "🎨" }
+      ]
+    },
+    {
+      title: "Frontend",
+      skills: [
+        { name: "React", icon: "⚛️" },
+        { name: "React Router", icon: "🛣️" },
+        { name: "Vite", icon: "⚡" },
+        { name: "Zustand", icon: "🐻" },
+        { name: "TanStack Query", icon: "🔄" }
+      ]
+    },
+    {
+      title: "UI & Styling",
+      skills: [
+        { name: "Tailwind CSS", icon: "💨" },
+        { name: "shadcn/ui", icon: "🧩" },
+        { name: "DaisyUI", icon: "🌼" },
         { name: "Bootstrap", icon: "🅱️" },
-        { name: "Python", icon: "🐍" }
+        { name: "Framer Motion", icon: "🎭" }
       ]
     },
     {
@@ -20,22 +36,41 @@ const Skills = () => {
       skills: [
         { name: "Node.js", icon: "🟢" },
         { name: "Express.js", icon: "🚀" },
-        { name: "React Router", icon: "🛣️" },
+        { name: "Flask", icon: "🧪" },
+        { name: "BullMQ", icon: "🐂" }
       ]
     },
     {
-      title: "Database",
+      title: "Databases",
       skills: [
         { name: "MongoDB", icon: "🍃" },
-        { name: "Oracle", icon: "🔴" }
+        { name: "MySQL", icon: "🐬" },
+        { name: "Redis", icon: "🟥" }
+      ]
+    },
+    {
+      title: "Machine Learning",
+      skills: [
+        { name: "scikit-learn", icon: "🔬" },
+        { name: "XGBoost", icon: "🌲" },
+        { name: "SHAP", icon: "🧠" }
+      ]
+    },
+    {
+      title: "Cloud & DevOps",
+      skills: [
+        { name: "Docker", icon: "🐳" },
+        { name: "AWS S3", icon: "🪣" },
+        { name: "Vercel", icon: "▲" },
+        { name: "Render", icon: "🖥️" },
+        { name: "Google Cloud", icon: "☁️" }
       ]
     },
     {
       title: "Tools",
       skills: [
         { name: "Git", icon: "📚" },
-        { name: "GitHub", icon: "🐙" },
-        { name: "Google Cloud", icon: "☁️" },
+        { name: "GitHub", icon: "🐙" }
       ]
     }
   ];
