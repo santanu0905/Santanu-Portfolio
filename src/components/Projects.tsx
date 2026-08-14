@@ -1,9 +1,27 @@
 import { Card } from '@/components/ui/card';
 import { Button } from '@/components/ui/button';
 import { ExternalLink, Github } from 'lucide-react';
+import bytelogImage from '@/assets/bytelog-preview.jpg';
+import medisenseImage from '@/assets/medisense-preview.jpg';
 
 const Projects = () => {
   const projects = [
+    {
+      title: "ByteLog — Full-Stack Blog Platform",
+      description: "A production-grade full-stack blog platform where users can publish, read, and like articles. Built with production concerns in mind rather than a toy CRUD app: asynchronous job processing via a queue system, rate limiting, caching, and cloud image storage. The backend runs as three coordinated processes (API + two background workers) backed by MySQL and Redis.",
+      image: bytelogImage,
+      tech: ["React 19", "Vite", "Tailwind CSS", "DaisyUI", "Node.js", "Express 5", "Sequelize (MySQL)", "Redis", "BullMQ", "AWS S3", "Docker Compose"],
+      liveUrl: "https://bytelog-blog.vercel.app/",
+      githubUrl: "https://github.com/santanumangaraj/Bytelog-blog"
+    },
+    {
+      title: "MediSense AI",
+      description: "An AI-powered health risk prediction platform that assesses diabetes, heart disease, hypertension, and obesity risk from user health data. Combines explainable machine learning (SHAP) with a full-stack app featuring role-based dashboards for patients, doctors, and admins, plus a doctor consultation/booking system.",
+      image: medisenseImage,
+      tech: ["React 19", "Vite", "Tailwind CSS", "shadcn/ui", "Zustand", "TanStack Query", "Node.js", "Express 5", "MongoDB", "Python", "Flask", "scikit-learn", "XGBoost", "SHAP"],
+      liveUrl: "https://medi-sense-ai-nu.vercel.app/",
+      githubUrl: "https://github.com/santanumangaraj/MediSense-AI"
+    },
     {
       title: "Women Safety Analytics",
       description: "Women Safety Analytics is a web-based application designed to enhance the safety of women by integrating real-time location tracking, hotspot/red-zone detection, and instant alerts/notifications. The project aims to provide awareness about unsafe areas, send notifications when someone enters a danger-prone location, and empower both users and volunteers to contribute to community safety.",

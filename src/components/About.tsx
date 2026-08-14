@@ -1,7 +1,7 @@
 import { Card } from '@/components/ui/card';
 import { Button } from '@/components/ui/button';
 import { Instagram, Linkedin, Mail, Github, Download } from 'lucide-react';
-import profileImage from '@/assets/Santanu-image.jpg';
+import profileImage from '@/assets/Santanu-profile.jpg';
 
 const About = () => {
   return (
@@ -16,7 +16,7 @@ const About = () => {
             <div className="space-y-4 text-lg text-muted-foreground leading-relaxed">
               <p>
                 I'm currently pursuing my B.Tech in Computer Science Engineering at 
-                Trident Academy of Technology,BBSR. I specialize in both frontend and 
+                Trident Academy of Technology,BBSR. I specialized in both frontend and 
                 backend development, transforming ideas into functional digital 
                 experiences using modern technologies.
               </p>
