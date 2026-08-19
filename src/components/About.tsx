@@ -75,7 +75,7 @@ const About = () => {
 
             <Button 
               className="mt-8 bg-primary hover:bg-primary/90 text-primary-foreground"
-              onClick={() => window.open('Santanu_resume.pdf', '_blank')}
+              onClick={() => window.open('Santanu_Resume(photo).pdf', '_blank')}
             >
               <Download className="w-4 h-4 mr-2" />
               Download Resume
